@@ -52,7 +52,7 @@ jobs:
       - name: Move and rename APK
         run: |
           mkdir -p out
-          cp app/build/outputs/apk/release/*.apk out/ubox-universal.apk
+          cp app/build/outputs/apk/release/*.apk out/ubox-release.apk
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
