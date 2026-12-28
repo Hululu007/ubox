@@ -504,7 +504,8 @@ internal fun BoxScope.FullscreenControls(
             }
             FsTextButton(
                 text = if (danmuOpen) "弹幕关" else "弹幕开",
-                selected = danmuOpen,
+                // 开关状态由文字表达, 不加选中底色.
+                selected = false,
                 onClick = onToggleDanmu,
             )
             FsTextButton(text = "搜弹幕", selected = false, onClick = onDanmuSearch)
